@@ -14,7 +14,17 @@ from data import CHECKINS, GOALS, RAW_LOG, TODAY
 # How many different days have a check in for this resolution.
 def days_done(checkins, resolution):
     return None
+seen = set()
+seen.add("2027-01-01")
+seen.add("2027-01-01")
+print(len(seen))   # 1
 
+def days_done(checkins, resolution):
+    days = set()
+    for date, name in checkins:     # each check-in is a (date, resolution) pair
+        if ______ == ______:        # is this the resolution we want?
+            days.add(______)
+    return ______                   # this fourth one: how many days are in the set?
 
 # -------- Level 2 --------
 # (longest, current) streak of days in a row. A missed day breaks it.
