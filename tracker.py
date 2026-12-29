@@ -21,10 +21,10 @@ print(len(seen))   # 1
 
 def days_done(checkins, resolution):
     days = set()
-    for date, name in checkins:     # each check-in is a (date, resolution) pair
-        if ______ == ______:        # is this the resolution we want?
+    for date, name in checkins:     
+        if ______ == ______:        
             days.add(______)
-    return ______                   # this fourth one: how many days are in the set?
+    return ______                  
 
 # -------- Level 2 --------
 # (longest, current) streak of days in a row. A missed day breaks it.
